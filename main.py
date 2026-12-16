@@ -6,7 +6,7 @@ pygame.init()
 
 #Fenster
 RESOLUTION = (1024, 768)
-pygame.display.set_mode(RESOLUTION)
+fenster = pygame.display.set_mode(RESOLUTION)
 
 
 
@@ -15,9 +15,10 @@ while True:
     
     
     #event handler
-    events = pygame.event.get()
-    for event in events:
+    for event in  pygame.event.get():
         if event.type == pygame.QUIT:
             exit()
-    
-    
+
+
+
+    fenster.fill("yellow")
