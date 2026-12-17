@@ -1,24 +1,19 @@
-import pygame
-
+from turtle import Screen
+import pygame # type: ignore
 pygame.init()
 
-
-
-#Fenster
+# Fenster
 RESOLUTION = (1024, 768)
-fenster = pygame.display.set_mode(RESOLUTION)
+screen = pygame.display.set_mode(RESOLUTION)
 
-
-
-#Game Loop
+# Game Loop
 while True:
     
-    
-    #event handler
+    # Event handler
     for event in  pygame.event.get():
         if event.type == pygame.QUIT:
             exit()
 
-
-
-    fenster.fill("yellow")
+    # Rendern
+    screen.fill((80, 255, 255))
+    pygame.display.flip()
