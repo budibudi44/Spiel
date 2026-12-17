@@ -1,13 +1,13 @@
-from turtle import Screen
 import pygame # type: ignore
 pygame.init()
 
 # Fenster
-RESOLUTION = (1024, 768)
+RESOLUTION = WIDTH, HEIGHT = (1024, 768)
 screen = pygame.display.set_mode(RESOLUTION)
 
 # Player
-player = pygame.Rect(0, 0, 100, 100)
+w, h = 200, 200
+player = pygame.Rect((WIDTH-w)//2, (HEIGHT-h)//2, w, h)
 
 # Game Loop
 while True:
